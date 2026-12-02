@@ -1,0 +1,11 @@
+algorithm,seed,success,total_reward,steps
+q_learning,42,1,83,18
+q_learning,123,1,83,18
+q_learning,456,1,83,18
+q_learning,789,1,83,18
+q_learning,2026,1,83,18
+sarsa,42,1,83,18
+sarsa,123,1,83,18
+sarsa,456,1,83,18
+sarsa,789,1,83,18
+sarsa,2026,1,83,18
